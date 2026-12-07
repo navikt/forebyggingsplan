@@ -1,11 +1,11 @@
-val flywayPostgresqlVersion = "13.12.1"
+val flywayPostgresqlVersion = "13.13.0"
 val hikariCPVersion = "7.1.0"
 val jetbrainsExposedVersion = "1.6.1"
-val kotestVersion = "6.2.6"
+val kotestVersion = "6.2.7"
 val kotlinxDatetimeVersion = "0.8.0-0.6.x-compat"
-val ktorVersion = "3.6.1"
-val mockOAuth2ServerVersion = "6.1.4"
-val mockServerVersion = "2.52.2"
+val ktorVersion = "3.6.2"
+val mockOAuth2ServerVersion = "7.0.2"
+val mockServerVersion = "2.52.3"
 val testcontainersVersion = "2.0.5"
 val wiremockVersion = "3.13.2"
 
@@ -48,7 +48,7 @@ dependencies {
     testImplementation("org.jetbrains.kotlinx:kotlinx-datetime:$kotlinxDatetimeVersion")
 
     // Database
-    implementation("org.postgresql:postgresql:42.7.14")
+    implementation("org.postgresql:postgresql:42.7.15")
     implementation("com.zaxxer:HikariCP:$hikariCPVersion")
     implementation("org.flywaydb:flyway-database-postgresql:$flywayPostgresqlVersion")
     implementation("org.jetbrains.exposed:exposed-core:$jetbrainsExposedVersion")
