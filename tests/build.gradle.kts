@@ -4,14 +4,14 @@ val jetbrainsExposedVersion = "1.6.1"
 val kotestVersion = "6.2.7"
 val kotlinxDatetimeVersion = "0.8.0-0.6.x-compat"
 val ktorVersion = "3.6.2"
-val mockOAuth2ServerVersion = "6.1.5"
+val mockOAuth2ServerVersion = "7.0.2"
 val mockServerVersion = "2.52.3"
 val testcontainersVersion = "2.0.5"
 val wiremockVersion = "3.13.2"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     application
 }
 
