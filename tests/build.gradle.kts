@@ -1,17 +1,17 @@
-val flywayPostgresqlVersion = "13.13.0"
+val flywayPostgresqlVersion = "13.14.0"
 val hikariCPVersion = "7.1.0"
 val jetbrainsExposedVersion = "1.6.1"
 val kotestVersion = "6.2.7"
 val kotlinxDatetimeVersion = "0.8.0-0.6.x-compat"
 val ktorVersion = "3.6.2"
-val mockOAuth2ServerVersion = "6.1.5"
-val mockServerVersion = "2.52.3"
+val mockOAuth2ServerVersion = "8.0.1"
+val mockServerVersion = "2.52.4"
 val testcontainersVersion = "2.0.5"
 val wiremockVersion = "3.13.2"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     application
 }
 
