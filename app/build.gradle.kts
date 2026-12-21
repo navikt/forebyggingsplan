@@ -1,17 +1,17 @@
 val arrowKtVersion = "2.3.0.1"
-val flywayPostgresqlVersion = "13.13.0"
+val flywayPostgresqlVersion = "13.14.0"
 val hikariCPVersion = "7.1.0"
 val ktorVersion = "3.6.2"
 val jetbrainsExposedVersion = "1.6.1"
 val kotlinxDatetimeVersion = "0.8.0-0.6.x-compat"
 val logbackVersion = "1.6.8"
 val logbackEncoderVersion = "9.0"
-val nimbusJoseJwtVersion = "10.11"
+val nimbusJoseJwtVersion = "10.11.1"
 val prometheusVersion = "1.18.0"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
-    kotlin("plugin.serialization") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
+    kotlin("plugin.serialization") version "2.5.0"
     id("application")
 }
 
